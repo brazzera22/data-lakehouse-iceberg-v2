@@ -228,3 +228,6 @@ __marimo__/
 spark-warehouse/
 derby.log
 metastore_db/
+
+data/*.csv
+hs_err_pid*.log
